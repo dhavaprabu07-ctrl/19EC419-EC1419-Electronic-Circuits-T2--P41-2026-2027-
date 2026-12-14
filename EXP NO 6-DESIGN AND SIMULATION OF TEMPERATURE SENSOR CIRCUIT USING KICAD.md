@@ -1,12 +1,5 @@
-<img width="622" height="673" alt="image" src="https://github.com/user-attachments/assets/b33c0934-b8a2-4c54-ab68-48948b95dd11" />
-<img width="626" height="270" alt="image" src="https://github.com/user-attachments/assets/fd3b8712-3a3d-47ac-9e77-35d206eaea16" />
-<img width="620" height="727" alt="image" src="https://github.com/user-attachments/assets/3b2f8d49-0648-432d-9c37-2450ccab4f7d" />
-<img width="598" height="737" alt="image" src="https://github.com/user-attachments/assets/f9fb759e-6fc0-4898-bebb-9425167818d9" />
-<img width="610" height="705" alt="image" src="https://github.com/user-attachments/assets/57d61277-f756-40b8-bb07-26816646e588" />
-
-
-## Kicad circuit diagram
-
-## output waveform
-
-## result
+<img width="1080" height="1541" alt="image" src="https://github.com/user-attachments/assets/c287d50a-c0be-44c2-a5fe-041532d854bd" />
+<img width="1600" height="1328" alt="image" src="https://github.com/user-attachments/assets/2b8ea31e-5b97-4ae3-a34c-6f3a43c8f74c" />
+<img width="1080" height="1558" alt="image" src="https://github.com/user-attachments/assets/96b79b7f-d9c2-494e-a4ec-ed9e80144d7c" />
+<img width="1600" height="1529" alt="image" src="https://github.com/user-attachments/assets/30752ab5-0e44-4abb-870b-5b1ae4a750f4" />
+<img width="1080" height="1533" alt="image" src="https://github.com/user-attachments/assets/0fb257a3-5cb0-4c21-8547-94edc2494b34" />
