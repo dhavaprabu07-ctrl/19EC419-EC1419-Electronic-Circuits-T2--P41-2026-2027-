@@ -1,15 +1,6 @@
-<img width="636" height="637" alt="image" src="https://github.com/user-attachments/assets/d1240a46-bd2b-4b90-9d76-505aca85c1f5" />
-<img width="607" height="320" alt="image" src="https://github.com/user-attachments/assets/288bad17-16d9-41b4-8deb-195bf521d8f1" />
-<img width="531" height="708" alt="image" src="https://github.com/user-attachments/assets/0fa8335e-15e2-47c4-ba90-7b5b9625869d" />
-<img width="658" height="280" alt="image" src="https://github.com/user-attachments/assets/da975464-a0d1-42f0-9325-8336d6867fb9" />
-<img width="635" height="372" alt="image" src="https://github.com/user-attachments/assets/4ac65efc-b9d6-43d8-99a1-c0c259ed5154" />
-<img width="670" height="536" alt="image" src="https://github.com/user-attachments/assets/db2bbade-c753-4049-b38e-a0abcbad2cab" />
-<img width="648" height="715" alt="image" src="https://github.com/user-attachments/assets/86718251-f8fe-4fbc-9438-c80b762a64a6" />
-<img width="605" height="150" alt="image" src="https://github.com/user-attachments/assets/e78b71c6-a340-4403-b5b3-32229f251f05" />
-
-
-## ADS circuit diagram
-
-## output waveforms
-
-## result
+<img width="899" height="1325" alt="image" src="https://github.com/user-attachments/assets/b7280c70-186b-460c-861b-9e32473bf148" />
+<img width="899" height="658" alt="image" src="https://github.com/user-attachments/assets/289a3ea9-169f-4ddc-9b80-e7e41df00bf6" />
+<img width="899" height="1375" alt="image" src="https://github.com/user-attachments/assets/531b7ead-e2d5-4836-846f-ada24764e7e8" />
+<img width="899" height="574" alt="image" src="https://github.com/user-attachments/assets/776a2e91-f772-4ace-8dff-40e3711ccf3a" />
+<img width="838" height="1321" alt="image" src="https://github.com/user-attachments/assets/cf7a51d8-c89b-4241-bcbd-9f8f1cf9b1e2" />
+<img width="855" height="1292" alt="image" src="https://github.com/user-attachments/assets/be2d096e-f0f3-4cc7-869c-796d4d2564f4" />
