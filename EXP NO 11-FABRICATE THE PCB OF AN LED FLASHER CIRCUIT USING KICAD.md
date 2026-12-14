@@ -1,13 +1,5 @@
-<img width="608" height="627" alt="image" src="https://github.com/user-attachments/assets/a9dc7949-2bff-4557-a65f-4a446d71004c" />
-<img width="653" height="292" alt="image" src="https://github.com/user-attachments/assets/839fc48e-ddde-4d66-ad66-1772faa696d0" />
-<img width="621" height="460" alt="image" src="https://github.com/user-attachments/assets/ff1f6ae0-c606-4a25-a5a8-f919cc103012" />
-<img width="591" height="527" alt="image" src="https://github.com/user-attachments/assets/02b7b407-30fb-4dfe-b22c-5b3f0e88adef" />
-<img width="683" height="726" alt="image" src="https://github.com/user-attachments/assets/aecf0fc7-2ee6-4bef-adcd-432ff0f405b1" />
-<img width="635" height="122" alt="image" src="https://github.com/user-attachments/assets/f0c22cf2-9ee5-459a-91cb-8538411b8ffc" />
-
-
-## Kicad circuit diagram
-
-## PCB 3D view
-
-## result
+<img width="1068" height="1600" alt="image" src="https://github.com/user-attachments/assets/b2ab7f94-c240-48db-9bab-ef2c5ea5c688" />
+<img width="1465" height="1600" alt="image" src="https://github.com/user-attachments/assets/63d17ad1-a1dc-49fb-9e64-b32008876e5c" />
+<img width="1046" height="1600" alt="image" src="https://github.com/user-attachments/assets/97288506-812b-4ae5-bdaa-888c9790540e" />
+<img width="1542" height="1600" alt="image" src="https://github.com/user-attachments/assets/02234d1f-a1f6-46dd-bb5b-1f1b0bed98ff" />
+<img width="1054" height="1600" alt="image" src="https://github.com/user-attachments/assets/7b34c209-16cb-4f88-b858-2887d9a93d4c" />
