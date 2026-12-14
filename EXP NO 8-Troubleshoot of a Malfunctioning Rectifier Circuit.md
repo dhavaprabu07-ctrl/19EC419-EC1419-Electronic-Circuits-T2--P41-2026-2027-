@@ -1,13 +1,5 @@
-<img width="613" height="686" alt="image" src="https://github.com/user-attachments/assets/84395c69-548f-402b-9561-3ab2bfca0163" />
-<img width="387" height="300" alt="image" src="https://github.com/user-attachments/assets/46c05016-b71f-42a9-b40f-1b49f31d20b3" />
-<img width="651" height="721" alt="image" src="https://github.com/user-attachments/assets/e38fc323-0e26-491d-b8dc-2cdef5aa72ac" />
-<img width="537" height="177" alt="image" src="https://github.com/user-attachments/assets/78697208-c185-470b-ae46-3aefce515722" />
-<img width="661" height="592" alt="image" src="https://github.com/user-attachments/assets/e09e8377-c841-434f-a6e6-27394cb075ce" />
-<img width="643" height="150" alt="image" src="https://github.com/user-attachments/assets/20f3fa20-64ed-4f77-bd24-223155f63f1d" />
-
-
-## tabulation
-
-## attach graph sheet
-
-## result
+<img width="899" height="1599" alt="image" src="https://github.com/user-attachments/assets/23d9d49b-2e20-44c5-8ebd-4b3e1a3b3137" />
+<img width="899" height="1599" alt="image" src="https://github.com/user-attachments/assets/7b55b99d-778d-4486-8695-a3f431965c82" />
+<img width="899" height="1599" alt="image" src="https://github.com/user-attachments/assets/2458ca4d-777d-42a7-b631-ced57a65380d" />
+<img width="899" height="1599" alt="image" src="https://github.com/user-attachments/assets/5cf3b5c8-6cd4-4018-9127-3f80661eeb0a" />
+<img width="899" height="1599" alt="image" src="https://github.com/user-attachments/assets/5f611e0e-852f-4f6a-9a59-b0b8c7ad3610" />
